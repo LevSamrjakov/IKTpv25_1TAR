@@ -39,13 +39,27 @@ namespace ExampleIKTpv25_1TAR
                 float a = float.Parse(Console.ReadLine());
                 Console.WriteLine("Number 2:");
                 float b = float.Parse(Console.ReadLine());
-                float Answer = ExampleFunctions.Sum(a, b);
+                float Answer = ExampleFunctions.Sum(a, b); //Uses another class
                 Console.WriteLine($"The sum of {a} and {b} equals {Answer}");
             }
             catch (Exception e)
             {
                 Console.WriteLine(e);
             }
+
+            Random Rnd = new Random();
+            int RandomNum = Rnd.Next(1, 24);
+
+            Console.WriteLine(ExampleFunctions.MonthName(RandomNum));
+            RandomNum = Rnd.Next(1, 24);
+
+            Text = ExampleFunctions.MonthName(RandomNum);
+            Console.WriteLine(Text);
+
+            //Juku and Cinema
+            Console.WriteLine(FirstFunctions.Juku());
+            Console.WriteLine(FirstFunctions.Juku(Name));
+            Console.WriteLine(FirstFunctions.Juku("Python"));
         }
     }
 }
